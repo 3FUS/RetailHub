@@ -1,7 +1,7 @@
 PyInstaller
 fastapi~=0.112.2
 uvicorn
-sqlalchemy
+sqlalchemy[asyncio]
 aiomysql
 pydantic~=2.11.7
 python-multipart==0.0.7
