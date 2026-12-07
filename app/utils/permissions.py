@@ -74,4 +74,8 @@ def build_store_permission_query(role_code: str):
                 )
             )
         )
+            # 货币过滤 (仅 CNY)
+            .where(
+            StoreModel.currency == 'CNY'
+        )
     )
